@@ -1,0 +1,52 @@
+# ── Data asli BRIN — TIDAK BOLEH UPLOAD ─────────────────────────────────────
+data/raw/
+data/processed/
+*.csv
+!data/synthetic/*.csv
+!data/synthetic/README.md
+
+# ── CatBoost artifacts (dari NB02) ──────────────────────────────────────────
+catboost_info/
+catboost_training.json
+learn_error.tsv
+time_left.tsv
+
+# ── NB01 cache (berisi data asli) ───────────────────────────────────────────
+outputs/nb01_cache/*.npz
+outputs/nb01_cache/*.npy
+outputs/nb01_cache/*.pkl
+outputs/nb01_cache/metadata_*.csv
+outputs/nb01_cache/hull_registry_final.csv
+
+# ── NB00 reports (berisi data asli) ─────────────────────────────────────────
+reports/nb00_data_quality_audit/*.csv
+reports/nb01_cache_split/*.csv
+reports/nb02_model_diagnostics/*.csv
+
+# ── Run-specific output folders ──────────────────────────────────────────────
+outputs/pinn_shipres_y1_*/
+outputs/pinn_shipres_y1_nb01_*/
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+*.pth
+*.pkl
+*.joblib
+
+# ── Jupyter ──────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# ── Temporary ────────────────────────────────────────────────────────────────
+tmp/
+*.log
+*.tmp
+
+# ── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
